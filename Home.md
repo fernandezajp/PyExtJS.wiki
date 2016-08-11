@@ -27,5 +27,5 @@ Just include the following libraries in your html.
            }
     
         </script>
-
-
+      </head>
+    </html>
