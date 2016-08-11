@@ -55,16 +55,44 @@ _Example:_
 Python
 
     >>> import numpy
-    >>> a = numpy.arange(6).reshape((3, 2))
-    >>> a.ravel()
+    >>> a = numpy.arange(6).reshape(3, 2)
+    >>> numpy.ravel(a)
         array([0, 1, 2, 3, 4, 5])
 
 <br>
 Javascript with PyExtJS
 
-    > a = numpy.arange(6).reshape([3, 2]);
+    > a = numpy.arange(6).reshape(3, 2);
       [[0, 1], [2, 3], [4, 5]]
-    > a.ravel();
+    > numpy.ravel(a);
+      [0, 1, 2, 3, 4, 5]
+
+<br>
+
+**<a name="flatten">ndarray.flatten</a>**
+
+Return a copy of the array collapsed into one dimension.  
+
+_Parameters:_  
+none.  
+_Returns:_  
+y : array_like. A copy of the input array, flattened to one dimension.  
+  
+_Example:_ 
+
+Python
+
+    >>> import numpy
+    >>> a = numpy.arange(6).reshape(3, 2)
+    >>> a.flatten()
+        array([0, 1, 2, 3, 4, 5])
+
+<br>
+Javascript with PyExtJS
+
+    > a = numpy.arange(6).reshape(3, 2);
+      [[0, 1], [2, 3], [4, 5]]
+    > a.flatten();
       [0, 1, 2, 3, 4, 5]
 
 <br>
