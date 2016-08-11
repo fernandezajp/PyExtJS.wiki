@@ -92,10 +92,10 @@ Python
     >>> import numpy
     >>> numpy.ones(5)
         array([ 1.,  1.,  1.,  1.,  1.])
-    >>> numpy.ones((3, 2))
+    >>> numpy.ones([3, 2])
         array([[ 1.,  1.],
-              [ 1.,  1.],
-              [ 1.,  1.]])
+               [ 1.,  1.],
+               [ 1.,  1.]])
 
 <br>
 Javascript with PyExtJS
