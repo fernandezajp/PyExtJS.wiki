@@ -48,4 +48,8 @@
     <td>ndarray.size</td>
     <td>Number of elements in the array.</td>
   </tr>
+  <tr>
+    <td>ndarray.T</td>
+    <td>Same as self.transpose(), except that self is returned if self.ndim < 2.</td>
+  </tr>
 </table>
