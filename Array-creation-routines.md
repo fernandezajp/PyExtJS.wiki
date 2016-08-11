@@ -28,8 +28,7 @@
   </tr>
 </table>  
 
-### Array attributes
-
+### Array attributes  
 
 <table>
   <tr>
@@ -51,5 +50,27 @@
   <tr>
     <td>ndarray.T</td>
     <td>Same as self.transpose(), except that self is returned if self.ndim < 2.</td>
+  </tr>
+</table>
+
+### Shape manipulation  
+  
+
+<table>
+  <tr>
+    <td>ndarray.reshape(shape)</td>
+    <td>Returns an array containing the same data with a new shape.</td>
+  </tr>
+  <tr>
+    <td>ndarray.transpose()</td>
+    <td>Returns a view of the array with axes transposed.</td>
+  </tr>
+  <tr>
+    <td>ndarray.flatten()</td>
+    <td>Return a copy of the array collapsed into one dimension.</td>
+  </tr>
+  <tr>
+    <td>ndarray.ravel()</td>
+    <td>Return a flattened array.</td>
   </tr>
 </table>
