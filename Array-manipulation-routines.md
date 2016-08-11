@@ -96,3 +96,32 @@ Javascript with PyExtJS
       [0, 1, 2, 3, 4, 5]
 
 <br>
+
+**<a name="T">numpy.ndarray.T</a>**
+
+Same as numpy.transpose().  
+
+_Parameters:_  
+none.  
+_Returns:_  
+y : array_like. An array with its axes permuted. A view is returned whenever possible.  
+  
+_Example:_ 
+
+Python
+
+    >>> import numpy
+    >>> a = numpy.arange(6).reshape(3, 2)
+    >>> a.T
+        array([[0, 2, 4],
+               [1, 3, 5]])
+
+<br>
+Javascript with PyExtJS
+
+    > a = numpy.arange(6).reshape(3, 2);
+      [[0, 1], [2, 3], [4, 5]]
+    > a.T;
+      [[0, 2, 4], [1, 3, 5]]
+
+<br>
