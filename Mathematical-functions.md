@@ -50,4 +50,14 @@
     <td>Convert angles from radians to degrees.</td>
   </tr>
 </table>
-# 		
+
+***
+**_numpy.sin(x)_**
+
+Trigonometric sine, element-wise.
+
+_Parameters:_  
+_x_ : array_like Angle, in radians (2 pi rad equals 360 degrees).  
+_Returns:_  
+_y_ : array_like The sine of each element of x.
+  
