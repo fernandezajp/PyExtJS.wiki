@@ -41,3 +41,30 @@ Javascript with PyExtJS
     > a = numpy.arange(6).reshape(3, 2);   // <----- It works without brackets also
     [[0, 1], [2, 3], [4, 5]]
 
+**<a id="ravel">numpy.ravel</a>**
+
+Return a contiguous flattened array.  
+
+_Parameters:_  
+_x_ : array_like input array. The elements in a are read in the order specified by order, and packed as a 1-D array.  
+_Returns:_  
+y : array_like. If a is a matrix, y is a 1-D ndarray, otherwise y is an array of the same subtype as a. The shape of the returned array is (a.size,). Matrices are special cased for backward compatibility.  
+  
+_Example:_ 
+
+Python
+
+    >>> import numpy
+    >>> a = numpy.arange(6).reshape((3, 2))
+    >>> a.ravel()
+        array([0, 1, 2, 3, 4, 5])
+
+<br>
+Javascript with PyExtJS
+
+    > a = numpy.arange(6).reshape([3, 2]);
+      [[0, 1], [2, 3], [4, 5]]
+    > a.ravel();
+      [0, 1, 2, 3, 4, 5]
+
+<br>
