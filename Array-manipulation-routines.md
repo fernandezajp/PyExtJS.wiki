@@ -24,3 +24,20 @@ reshaped_array.
   
 _Example:_  
   
+Python
+
+    >>> import numpy
+    >>> a = numpy.arange(6).reshape([3, 2])
+    >>> a
+        array([[0, 1],
+               [2, 3],
+               [4, 5]])
+
+<br>
+Javascript with PyExtJS
+
+    > a = numpy.arange(6).reshape([3, 2]);
+    [[0, 1], [2, 3], [4, 5]]
+    > a = numpy.arange(6).reshape(3, 2);
+    [[0, 1], [2, 3], [4, 5]]
+
