@@ -12,8 +12,15 @@ ndarray.T
 
 concatenate((a1, a2, ...)
 
-***  
-#### _<a id="reshape">numpy.reshape</a>_  
+***
+**<a id="reshape">numpy.reshape</a>**
+
 Gives a new shape to an array without changing its data.  
 
-Parameters:
+_Parameters:_  
+_x_ : array_like Angle to be reshaped.
+_Returns:_  
+reshaped_array.  
+  
+_Example:_  
+  
