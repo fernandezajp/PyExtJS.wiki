@@ -1,16 +1,16 @@
 ### Changing array shape
 
-reshape(a, newshape)  
-ravel(a)  
-ndarray.flatten([order])  
+<a href="#reshape">reshape(a, newshape)</a>  
+<a href="#ravel">ravel(a)</a>  
+<a href="#flatten">ndarray.flatten([order])</a>  
 
 ### Transpose-like operations  
 
-ndarray.T  
+<a href="#T">ndarray.T</a>  
 
 ### Joining arrays  
 
-concatenate((a1, a2, ...)
+<a href="#concatenate">concatenate((a1, a2, ...)</a>
 
 ***
 **<a id="reshape">numpy.reshape</a>**
