@@ -14,9 +14,8 @@ Just include the following libraries in your html.
     <script type="text/javascript" src="ss.js"></script>
     <script type="text/javascript" src="Numpy.js"></script>
     <script type="text/javascript" src="PolySolve.js"></script>
-    <script type="text/javascript" src="Scipy.js"></script>
-<br>
+    <script type="text/javascript" src="Scipy.js"></script>  
 
-### finally
+### Finally
 code javascript like you're programming in python
 
