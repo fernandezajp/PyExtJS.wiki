@@ -38,6 +38,6 @@ Javascript with PyExtJS
 
     > a = numpy.arange(6).reshape([3, 2]);
     [[0, 1], [2, 3], [4, 5]]
-    > a = numpy.arange(6).reshape(3, 2);
+    > a = numpy.arange(6).reshape(3, 2);   // <----- It works without brackets also
     [[0, 1], [2, 3], [4, 5]]
 
