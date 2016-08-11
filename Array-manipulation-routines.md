@@ -18,7 +18,7 @@ concatenate((a1, a2, ...)
 Gives a new shape to an array without changing its data.  
 
 _Parameters:_  
-_x_ : array_like Angle to be reshaped.
+_x_ : array_like Angle to be reshaped.  
 _Returns:_  
 reshaped_array.  
   
