@@ -16,3 +16,7 @@ Just include the following libraries in your html.
     <script type="text/javascript" src="PolySolve.js"></script>
     <script type="text/javascript" src="Scipy.js"></script>
 <br>
+
+### finally
+code javascript like you're programming in python
+
