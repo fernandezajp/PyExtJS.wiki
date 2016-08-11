@@ -13,7 +13,7 @@
 <a href="#concatenate">concatenate((a1, a2, ...)</a>
 
 ***
-**<a id="reshape">numpy.reshape</a>**
+**<a name="reshape">numpy.reshape</a>**
 
 Gives a new shape to an array without changing its data.  
 
@@ -41,7 +41,7 @@ Javascript with PyExtJS
     > a = numpy.arange(6).reshape(3, 2);   // <----- It works without brackets also
     [[0, 1], [2, 3], [4, 5]]
 
-**<a id="ravel">numpy.ravel</a>**
+**<a name="ravel">numpy.ravel</a>**
 
 Return a contiguous flattened array.  
 
