@@ -2,7 +2,7 @@
 
 <a href="#reshape">reshape(a, newshape)</a>  
 <a href="#ravel">ravel(a)</a>  
-<a href="#flatten">ndarray.flatten([order])</a>  
+<a href="#flatten">ndarray.flatten()</a>  
 
 ### Transpose-like operations  
 
