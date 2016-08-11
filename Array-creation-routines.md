@@ -81,7 +81,7 @@
 Return a new array of given shape and type, filled with ones.  
 
 _Parameters:_  
-_shape_ : int or sequence of ints
+_shape_ : int or sequence of ints.  
 _Returns:_  
 ndarray. Array of ones with the given shape, dtype, and order.
   
