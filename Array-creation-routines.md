@@ -19,11 +19,33 @@
     <td>Return evenly spaced values within a given interval.</td>
   </tr>
   <tr>
-    <td>linspace(start, stop[, num, endpoint)</td>
+    <td>linspace(start, stop[, num, endpoint])</td>
     <td>Return evenly spaced numbers over a specified interval.</td>
   </tr>
   <tr>
-    <td>logspace(start, stop[, num, endpoint, base)</td>
+    <td>logspace(start, stop[, num, endpoint, base])</td>
     <td>Return numbers spaced evenly on a log scale.</td>
   </tr>
 </table>  
+
+### Array attributes
+
+
+<table>
+  <tr>
+    <td>ndarray.shape</td>
+    <td>Tuple of array dimensions.</td>
+  </tr>
+  <tr>
+    <td>ndarray.strides</td>
+    <td>Tuple of bytes to step in each dimension when traversing an array.</td>
+  </tr>
+  <tr>
+    <td>ndarray.ndim</td>
+    <td>Number of array dimensions.</td>
+  </tr>
+  <tr>
+    <td>ndarray.size</td>
+    <td>Number of elements in the array.</td>
+  </tr>
+</table>
