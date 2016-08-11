@@ -59,5 +59,16 @@ Trigonometric sine, element-wise.
 _Parameters:_  
 _x_ : array_like Angle, in radians (2 pi rad equals 360 degrees).  
 _Returns:_  
-_y_ : array_like The sine of each element of x.
+_y_ : array_like The sine of each element of x.  
   
+_Example:_  
+Print sine of one angle  
+
+_Python_
+
+    >>> np.sin(np.pi/2.)  
+
+_Javascript_
+
+    > np.sin(np.pi/2)
+
