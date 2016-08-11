@@ -11,21 +11,21 @@ python language to javascript.
 
 Just include the following libraries in your html.
 
-<!doctype html>
-<html>
-  <head>
-    <script type="text/javascript" src="../js/ss.js"></script>
-    <script type="text/javascript" src="../js/Numpy.js"></script>
-    <script type="text/javascript" src="../js/PolySolve.js"></script>
-    <script type="text/javascript" src="../js/Scipy.js"></script>
-    <script type="text/javascript">
+    <!doctype html>
+    <html>
+      <head>
+        <script type="text/javascript" src="../js/ss.js"></script>
+        <script type="text/javascript" src="../js/Numpy.js"></script>
+        <script type="text/javascript" src="../js/PolySolve.js"></script>
+        <script type="text/javascript" src="../js/Scipy.js"></script>
+        <script type="text/javascript">
 
-       // Use Numpy & Scipy like python in javascript
-
-       function ready() {
-           var ls = numpy.linspace(2.0,3.0,5);
-       }
-
-    </script>
+           // Use Numpy & Scipy like python in javascript
+    
+           function ready() {
+               var ls = numpy.linspace(2.0,3.0,5);
+           }
+    
+        </script>
 
 
