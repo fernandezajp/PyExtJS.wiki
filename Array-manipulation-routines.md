@@ -1,5 +1,7 @@
 ### Changing array shape
 
+reshape(a, newshape)  
+ravel(a)  
 ndarray.flatten([order])  
 
 ### Transpose-like operations  
