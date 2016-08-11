@@ -4,7 +4,7 @@
 ### <a id="what-is-pyextjs">What is PyExtJs?</a>
 
 Python Extension Packages in Javascript is open-source implementation of some common libraries used
-in the scientific python programming. The main goal of this project is to improve migration of
+in the scientific python programming. The main goal of this project is to improve migration from
 python language to javascript.
 
 ### <a id="installation">Installation</a>
