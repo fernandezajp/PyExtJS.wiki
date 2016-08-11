@@ -2,7 +2,7 @@
 
 <table>
   <tr>
-    <td>ones(shape)</td>
+    <td><a href="#ones">ones(shape)</a></td>
     <td>Return a new array of given shape and type, filled with ones.</td>
   </tr>
   <tr>
@@ -73,4 +73,34 @@
     <td>ndarray.ravel()</td>
     <td>Return a flattened array.</td>
   </tr>
-</table>
+</table> 
+ 
+***
+**<a name="ones">ones(shape)</a>**
+
+Return a new array of given shape and type, filled with ones.  
+
+_Parameters:_  
+_shape_ : int or sequence of ints
+_Returns:_  
+ndarray. Array of ones with the given shape, dtype, and order.
+  
+_Example:_  
+
+Python
+
+    >>> import numpy
+    >>> numpy.ones(5)
+        array([ 1.,  1.,  1.,  1.,  1.])
+    >>> numpy.ones((3, 2))
+        array([[ 1.,  1.],
+              [ 1.,  1.],
+              [ 1.,  1.]])
+
+<br>
+Javascript with PyExtJS
+
+    > numpy.ones(5);
+      [1, 1, 1, 1, 1]
+    > numpy.ones([3, 2]);
+      [[1, 1],[1, 1],[1, 1]]
