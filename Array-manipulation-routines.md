@@ -125,3 +125,36 @@ Javascript with PyExtJS
       [[0, 2, 4], [1, 3, 5]]
 
 <br>
+
+**<a name="concatenate">numpy.concatenate([a1, a2, ...])</a>**
+
+Join a sequence of arrays along an existing axis.  
+
+_Parameters:_  
+a1, a2, ... : sequence of array_like. The arrays must have the same shape, except in the dimension corresponding to axis (the first, by default).  
+_Returns:_  
+res : ndarray. The concatenated array.  
+  
+_Example:_ 
+
+Python
+
+    >>> import numpy as np
+    >>> a = np.array([[1, 2], [3, 4]])
+    >>> b = np.array([[5, 6]])
+    >>> np.concatenate([a, b])
+        array([[1, 2],
+               [3, 4],
+               [5, 6]])
+
+<br>
+Javascript with PyExtJS
+
+    > a = np.array([[1, 2], [3, 4]]);
+      [[0, 1], [3, 4]]
+    > b = np.array([[5, 6]]);
+      [[5, 6]]
+    > np.concatenate([a, b]);
+      [[0, 1], [3, 4],[5, 6]]
+
+<br>
