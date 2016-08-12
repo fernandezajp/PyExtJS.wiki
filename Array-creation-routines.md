@@ -19,7 +19,7 @@
     <td>Return evenly spaced values within a given interval.</td>
   </tr>
   <tr>
-    <td>linspace(start, stop[, num, endpoint])</td>
+    <td><a href="#linspace">linspace(start, stop[, num, endpoint])</a></td>
     <td>Return evenly spaced numbers over a specified interval.</td>
   </tr>
   <tr>
@@ -171,5 +171,33 @@ Javascript with PyExtJS
       [3, 4, 5, 6]
     > numpy.arange(3,7,2)
       [3, 5]
+
+<br>
+**<a name="linspace">numpy.linspace</a>**
+
+Return evenly spaced numbers over a specified interval.
+Returns num evenly spaced samples, calculated over the interval [start, stop].  
+
+*_Parameters:_*  
+**_start_** : scalar, The starting value of the sequence.  
+**_stop_** : scalar, The end value of the sequence, unless endpoint is set to False. In that case, the sequence consists of all but the last of num + 1 evenly spaced samples, so that stop is excluded. Note that the step size changes when endpoint is False.  
+**_num_** : int, optional. Number of samples to generate. Default is 50. Must be non-negative.  
+  
+*_Returns:_*  
+**_samples_** : ndarray. There are num equally spaced samples in the closed interval [start, stop] or the half-open interval [start, stop) (depending on whether endpoint is True or False).  
+
+_Example:_  
+
+Python
+
+    >>> import numpy
+    >>> numpy.linspace(2.0, 3.0, 5)
+        array([ 2.  ,  2.25,  2.5 ,  2.75,  3.  ])
+
+<br>
+Javascript with PyExtJS
+
+    > numpy.linspace(2.0, 3.0, 5);
+      [2, 2.25, 2.5, 2.75, 3]
 
 <br>
