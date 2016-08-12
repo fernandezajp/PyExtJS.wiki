@@ -90,7 +90,7 @@ _Python_
 
 _Javascript_
 
-    > np.cos(np.array([0, np.pi/2, np.pi]))
+    > np.cos(np.array([-np.pi,np.pi/2,np.pi]))
 
   
 **<a name="tan">_numpy.tan(x)_</a>**
@@ -111,5 +111,5 @@ _Python_
 
 _Javascript_
 
-    > np.tan(np.array([0, np.pi/2, np.pi]))  
+    > np.tan(np.array([-np.pi,np.pi/2,np.pi]));  
   
