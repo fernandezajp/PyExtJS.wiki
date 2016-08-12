@@ -2,51 +2,51 @@
 
 <table>
   <tr>
-    <td>sin(x)</td>
+    <td><a href="#sin">sin(x)</a></td>
     <td>Trigonometric sine, element-wise.</td>
   </tr>
   <tr>
-    <td>cos(x)</td>
+    <td><a href="#cos">cos(x)</a></td>
     <td>Cosine element-wise.</td>
   </tr>
   <tr>
-    <td>tan(x)</td>
+    <td><a href="#tan">tan(x)</a></td>
     <td>Compute tangent element-wise.</td>
   </tr>
   <tr>
-    <td>arcsin(x)</td>
+    <td><a href="#arcsin">arcsin(x)</a></td>
     <td>Inverse sine, element-wise.</td>
   </tr>
   <tr>
-    <td>arccos(x)</td>
+    <td><a href="#arccos">arccos(x)</a></td>
     <td>Trigonometric inverse cosine, element-wise.</td>
   </tr>
   <tr>
-    <td>arctan(x)</td>
+    <td><a href="#arctan">arctan(x)</a></td>
     <td>Trigonometric inverse tangent, element-wise.</td>
   </tr>
   <tr>
-    <td>hypot(x1, x2)</td>
+    <td><a href="#hypot">hypot(x1, x2)</a></td>
     <td>Given the “legs” of a right triangle, return its hypotenuse.</td>
   </tr>
   <tr>
-    <td>arctan2(x1, x2)</td>
+    <td><a href="#arctan2">arctan2(x1, x2)</a></td>
     <td>Element-wise arc tangent of x1/x2 choosing the quadrant correctly.</td>
   </tr>
   <tr>
-    <td>degrees(x)</td>
+    <td><a href="#degrees">degrees(x)</a></td>
     <td>Convert angles from radians to degrees.</td>
   </tr>
   <tr>
-    <td>radians(x)</td>
+    <td><a href="#radians">radians(x)</a></td>
     <td>Convert angles from degrees to radians.</td>
   </tr>
   <tr>
-    <td>deg2rad(x)</td>
+    <td><a href="#deg2rad">deg2rad(x)</a></td>
     <td>Convert angles from degrees to radians.</td>
   </tr>
   <tr>
-    <td>rad2deg(x)</td>
+    <td><a href="#rad2deg">rad2deg(x)</a></td>
     <td>Convert angles from radians to degrees.</td>
   </tr>
 </table>
