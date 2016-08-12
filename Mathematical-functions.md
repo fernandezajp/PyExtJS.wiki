@@ -175,3 +175,22 @@ _Javascript_
 
     > np.arctan([0, 1]);  
   
+**<a name="arctan">_numpy.hypot(x1, x2)_</a>**
+
+Given the “legs” of a right triangle, return its hypotenuse.
+
+_Parameters:_  
+_x1_,_x2_ : array_like. Leg of the triangle(s).  
+_Returns:_  
+_z_ : ndarray. The hypotenuse of the triangle(s).  
+  
+_Example:_  
+
+_Python_
+
+    >>> np.hypot(np.ones([3, 3]), [4])  
+
+_Javascript_
+
+    > np.hypot(np.ones([3, 3]), [4]);  
+  
