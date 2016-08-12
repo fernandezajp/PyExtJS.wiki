@@ -19,11 +19,11 @@
     <td>Return evenly spaced values within a given interval.</td>
   </tr>
   <tr>
-    <td><a href="#linspace">linspace(start, stop[, num, endpoint])</a></td>
+    <td><a href="#linspace">linspace(start, stop[, num])</a></td>
     <td>Return evenly spaced numbers over a specified interval.</td>
   </tr>
   <tr>
-    <td>logspace(start, stop[, num, endpoint, base])</td>
+    <td><a href="#logspace">logspace(start, stop[, num, base=10.0])</a></td>
     <td>Return numbers spaced evenly on a log scale.</td>
   </tr>
 </table>  
@@ -199,5 +199,34 @@ Javascript with PyExtJS
 
     > numpy.linspace(2.0, 3.0, 5);
       [2, 2.25, 2.5, 2.75, 3]
+
+<br>
+**<a name="logspace">numpy.logspace</a>**
+
+Return numbers spaced evenly on a log scale.
+In linear space, the sequence starts at base ** start (base to the power of start) and ends with base ** stop 
+
+*_Parameters:_*  
+**_start_** : float, base ** start is the starting value of the sequence.  
+**_stop_** : float, base ** stop is the final value of the sequence, unless endpoint is False. In that case, num + 1 values are spaced over the interval in log-space, of which all but the last (a sequence of length num) are returned.  
+**_num_** : int, optional. Number of samples to generate. Default is 50. Must be non-negative.  
+**_base_** : float, optional.  The base of the log space. The step size between the elements in ln(samples) / ln(base) (or log_base(samples)) is uniform. Default is 10.0.  
+  
+*_Returns:_*  
+**_samples_** : ndarraynum samples, equally spaced on a log scale.  
+
+_Example:_  
+
+Python
+
+    >>> import numpy
+    >>> numpy.logspace(2.0, 3.0, 5)
+        array([100.,177.827941,316.22776602,562.34132519,1000.])
+
+<br>
+Javascript with PyExtJS
+
+    > numpy.logspace(2.0, 3.0, 5);
+      [100, 177.82794100389228, 316.22776601683796, 562.341325190349, 1000]
 
 <br>
