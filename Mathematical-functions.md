@@ -52,7 +52,7 @@
 </table>
 
 ***
-**_numpy.sin(x)_**
+**<a name="sin">_numpy.sin(x)_</a>**
 
 Trigonometric sine, element-wise.
 
@@ -71,4 +71,45 @@ _Python_
 _Javascript_
 
     > np.sin(np.pi/2)
+  
+**<a name="cos">_numpy.cos(x)_</a>**
 
+Trigonometric cosine, element-wise.
+
+_Parameters:_  
+_x_ : array_like. Input array in radians.  
+_Returns:_  
+_y_ : ndarray. The corresponding cosine values.  
+  
+_Example:_  
+Print cosine of one angle  
+
+_Python_
+
+    >>> np.cos(np.array([0, np.pi/2, np.pi]))  
+
+_Javascript_
+
+    > np.cos(np.array([0, np.pi/2, np.pi]))
+
+  
+**<a name="tan">_numpy.tan(x)_</a>**
+
+Compute tangent element-wise.
+
+_Parameters:_  
+_x_ : array_like. Input array in radians.  
+_Returns:_  
+_y_ : ndarray. The corresponding tangent values.  
+  
+_Example:_  
+Print tangent of one angle  
+
+_Python_
+
+    >>> np.tan(np.array([0, np.pi/2, np.pi]))  
+
+_Javascript_
+
+    > np.tan(np.array([0, np.pi/2, np.pi]))  
+  
