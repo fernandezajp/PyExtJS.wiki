@@ -103,4 +103,35 @@ Javascript with PyExtJS
     > numpy.ones(5);
       [1, 1, 1, 1, 1]
     > numpy.ones([3, 2]);
-      [[1, 1],[1, 1],[1, 1]]
+      [[1, 1],[1, 1],[1, 1]]  
+
+**<a name="ones">zeros(shape)</a>**
+
+Return a new array of given shape and type, filled with zeros.  
+
+_Parameters:_  
+_shape_ : int or sequence of ints.  
+_Returns:_  
+ndarray. Array of ones with the given shape, dtype, and order.
+  
+_Example:_  
+
+Python
+
+    >>> import numpy
+    >>> numpy.zeros(5)
+        array([ 0.,  0.,  0.,  0.,  0.])
+    >>> numpy.zeros([3, 2])
+        array([[ 0.,  0.],
+               [ 0.,  0.],
+               [ 0.,  0.]])
+
+<br>
+Javascript with PyExtJS
+
+    > numpy.zeros(5);
+      [0, 0, 0, 0, 0]
+    > numpy.zeros([3, 2]);
+      [[0, 0],[0, 0],[0, 0]]
+
+<br>
