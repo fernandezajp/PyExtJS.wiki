@@ -9,6 +9,18 @@ python language to javascript.
 
 ### <a id="installation">Installation</a>
 
+### on node.js  
+
+		$ npm install pyextjs  
+<br>
+
+		> require('pyextjs');
+
+		> numpy.linspace(2.0,3.0,5);
+<br>
+
+### on the browser  
+
 Just include the following libraries in your html.
 
     <!doctype html>
@@ -21,11 +33,11 @@ Just include the following libraries in your html.
         <script type="text/javascript">
 
            // Use Numpy & Scipy like python in javascript
-    
+
            function ready() {
                var ls = numpy.linspace(2.0,3.0,5);
            }
-    
+
         </script>
       </head>
     </html>
