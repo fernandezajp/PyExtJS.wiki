@@ -289,3 +289,24 @@ Javascript with PyExtJS
     > a.ndim;
       2
 
+**<a name="size">numpy.ndarray.size</a>**  
+
+Number of elements in the array.  
+
+Python
+
+    >>> import numpy
+    >>> a = numpy.arange(6).reshape((3, 2))
+    >>> a.size
+        6
+
+<br>
+Javascript with PyExtJS
+
+    > a = numpy.arange(6).reshape([3, 2]);
+    [[0, 1], [2, 3], [4, 5]]
+    > a.size;
+      6
+
+<br>
+
