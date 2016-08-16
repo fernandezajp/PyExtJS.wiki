@@ -339,7 +339,7 @@ Gives a new shape to an array without changing its data.
 Python
 
     >>> import numpy
-    >>> numpy.arange(6).reshape((3, 2))
+    >>> numpy.arange(6).reshape([3, 2])
     array([[0, 1],
            [2, 3],
            [4, 5]])
@@ -348,5 +348,33 @@ Javascript with PyExtJS
 
     > numpy.arange(6).reshape([3, 2]);
     [[0, 1], [2, 3], [4, 5]]
+
+<br>
+
+**<a name="transpose">numpy.transpose</a>**  
+
+Permute the dimensions of an array.
+
+*_Parameters:_*  
+**_a_** : array_like, Input array.  
+
+*_ Returns:_*  
+**_p_** : ndarray, a with its axes permuted. A view is returned whenever possible.  
+
+Python
+
+    >>> import numpy
+    >>> a = numpy.arange(6).reshape((3, 2))
+    >>> np.transpose(a)
+        array([[0, 2, 4],
+               [1, 3, 5]])
+
+<br>
+Javascript with PyExtJS
+
+    > a = numpy.arange(6).reshape([3, 2]);
+      [[0, 1], [2, 3], [4, 5]]
+    > np.transpose(a);
+      [[0, 2, 4], [1, 3, 5]]
 
 <br>
