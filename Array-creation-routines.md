@@ -310,3 +310,24 @@ Javascript with PyExtJS
 
 <br>
 
+**<a name="T">numpy.ndarray.size</a>**  
+
+Same as self.transpose(), except that self is returned if self.ndim < 2.
+
+Python
+
+    >>> import numpy
+    >>> a = numpy.arange(6).reshape((3, 2))
+    >>> a.T
+        array([[0, 2, 4],
+               [1, 3, 5]])
+
+<br>
+Javascript with PyExtJS
+
+    > a = numpy.arange(6).reshape([3, 2]);
+      [[0, 1], [2, 3], [4, 5]]
+    > a.T;
+      [[0, 2, 4], [1, 3, 5]]
+
+<br>
