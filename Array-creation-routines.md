@@ -32,23 +32,23 @@
 
 <table>
   <tr>
-    <td>ndarray.shape</td>
+    <td><a href="#shape">ndarray.shape</a></td>
     <td>Tuple of array dimensions.</td>
   </tr>
   <tr>
-    <td>ndarray.strides</td>
+    <td><a href="#strides">ndarray.strides</a></td>
     <td>Tuple of bytes to step in each dimension when traversing an array.</td>
   </tr>
   <tr>
-    <td>ndarray.ndim</td>
+    <td><a href="#ndim">ndarray.ndim</a></td>
     <td>Number of array dimensions.</td>
   </tr>
   <tr>
-    <td>ndarray.size</td>
+    <td><a href="#size">ndarray.size</a></td>
     <td>Number of elements in the array.</td>
   </tr>
   <tr>
-    <td>ndarray.T</td>
+    <td><a href="#T">ndarray.T</a></td>
     <td>Same as self.transpose(), except that self is returned if self.ndim < 2.</td>
   </tr>
 </table>
