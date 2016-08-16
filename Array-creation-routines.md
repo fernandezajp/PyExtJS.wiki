@@ -270,3 +270,22 @@ Javascript with PyExtJS
       [2, 1]
     # Very important: in this library the element has 1 byte  
 
+**<a name="ndim">numpy.ndarray.ndim</a>**  
+
+Number of array dimensions.  
+
+Python
+
+    >>> import numpy
+    >>> a = numpy.arange(6).reshape((3, 2))
+    >>> a.ndim
+        2
+
+<br>
+Javascript with PyExtJS
+
+    > a = numpy.arange(6).reshape([3, 2]);
+    [[0, 1], [2, 3], [4, 5]]
+    > a.ndim;
+      2
+
