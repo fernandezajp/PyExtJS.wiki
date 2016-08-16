@@ -230,3 +230,24 @@ Javascript with PyExtJS
       [100, 177.82794100389228, 316.22776601683796, 562.341325190349, 1000]
 
 <br>
+
+**<a name="logspace">numpy.ndarray.shape</a>**  
+
+Tuple of array dimensions.  
+
+Python
+
+    >>> import numpy
+    >>> a = numpy.arange(6).reshape((3, 2))
+    >>> a.shape
+        (3, 2)
+
+<br>
+Javascript with PyExtJS
+
+    > a = numpy.arange(6).reshape([3, 2]);
+    [[0, 1], [2, 3], [4, 5]]
+    > a.shape;
+      [3, 2]
+
+
