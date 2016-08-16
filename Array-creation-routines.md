@@ -331,3 +331,22 @@ Javascript with PyExtJS
       [[0, 2, 4], [1, 3, 5]]
 
 <br>
+
+**<a name="reshape">numpy.reshape</a>**  
+
+Gives a new shape to an array without changing its data.  
+
+Python
+
+    >>> import numpy
+    >>> numpy.arange(6).reshape((3, 2))
+    array([[0, 1],
+           [2, 3],
+           [4, 5]])
+<br>
+Javascript with PyExtJS
+
+    > numpy.arange(6).reshape([3, 2]);
+    [[0, 1], [2, 3], [4, 5]]
+
+<br>
