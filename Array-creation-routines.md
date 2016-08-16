@@ -231,7 +231,7 @@ Javascript with PyExtJS
 
 <br>
 
-**<a name="logspace">numpy.ndarray.shape</a>**  
+**<a name="shape">numpy.ndarray.shape</a>**  
 
 Tuple of array dimensions.  
 
@@ -250,4 +250,23 @@ Javascript with PyExtJS
     > a.shape;
       [3, 2]
 
+**<a name="shape">numpy.ndarray.strides</a>**  
+
+Tuple of bytes to step in each dimension when traversing an array.  
+
+Python
+
+    >>> import numpy
+    >>> a = numpy.arange(6).reshape((3, 2))
+    >>> a.strides
+        (16, 8)
+
+<br>
+Javascript with PyExtJS
+
+    > a = numpy.arange(6).reshape([3, 2]);
+    [[0, 1], [2, 3], [4, 5]]
+    > a.strides;
+      [2, 1]
+    # Very important: in this library the element has 1 byte  
 
