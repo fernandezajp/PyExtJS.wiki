@@ -58,19 +58,19 @@
 
 <table>
   <tr>
-    <td>ndarray.reshape(shape)</td>
+    <td><a href="#reshape">ndarray.reshape(shape)</a></td>
     <td>Returns an array containing the same data with a new shape.</td>
   </tr>
   <tr>
-    <td>ndarray.transpose()</td>
+    <td><a href="#transpose">ndarray.transpose()</a></td>
     <td>Returns a view of the array with axes transposed.</td>
   </tr>
   <tr>
-    <td>ndarray.flatten()</td>
+    <td><a href="#flatten">ndarray.flatten()</a></td>
     <td>Return a copy of the array collapsed into one dimension.</td>
   </tr>
   <tr>
-    <td>ndarray.ravel()</td>
+    <td><a href="#ravel">ndarray.ravel()</a></td>
     <td>Return a flattened array.</td>
   </tr>
 </table> 
@@ -358,7 +358,7 @@ Permute the dimensions of an array.
 *_Parameters:_*  
 **_a_** : array_like, Input array.  
 
-*_ Returns:_*  
+*_Returns:_*  
 **_p_** : ndarray, a with its axes permuted. A view is returned whenever possible.  
 
 Python
@@ -376,5 +376,57 @@ Javascript with PyExtJS
       [[0, 1], [2, 3], [4, 5]]
     > np.transpose(a);
       [[0, 2, 4], [1, 3, 5]]
+
+<br>
+
+**<a name="flatten">numpy.ndarray.flatten</a>**  
+
+Return a copy of the array collapsed into one dimension.  
+
+*_Returns:_*  
+**_y_** : ndarray, A copy of the input array, flattened to one dimension.  
+
+Python
+
+    >>> import numpy
+    >>> a = numpy.arange(6).reshape((3, 2))
+    >>> a.flatten()
+        array([0, 1, 2, 3, 4, 5])
+
+<br>
+Javascript with PyExtJS
+
+    > a = numpy.arange(6).reshape([3, 2]);
+      [[0, 1], [2, 3], [4, 5]]
+    > a.flatten();
+      [0, 1, 2, 3, 4, 5]
+
+<br>
+
+**<a name="ravel">numpy.ravel</a>**  
+
+Return a contiguous flattened array.  
+A 1-D array, containing the elements of the input, is returned. A copy is made only if needed.  
+
+*_Parameters:_*  
+**_a_** : array_like, Input array. The elements in a are read in the order specified by order, and packed as a 1-D array.   
+
+*_Returns:_*  
+**_y_** : array_like, If a is a matrix, y is a 1-D ndarray, otherwise y is an array of the same subtype as a. The shape of the returned array is (a.size,). Matrices are special cased for backward compatibility.  
+
+Python
+
+    >>> import numpy
+    >>> a = numpy.arange(6).reshape((3, 2))
+    >>> numpy.ravel(a)
+        array([0, 1, 2, 3, 4, 5])
+
+<br>
+Javascript with PyExtJS
+
+    > a = numpy.arange(6).reshape([3, 2]);
+      [[0, 1], [2, 3], [4, 5]]
+    > numpy.ravel(a);
+      [0, 1, 2, 3, 4, 5]
 
 <br>
