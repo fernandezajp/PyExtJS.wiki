@@ -19,4 +19,6 @@ Least squares polynomial fit.
 **_deg_** : int. Degree of the fitting polynomial.
 
 *_Returns:_*  
-**_p_** : ndarray.  
+**_p_** : ndarray. Polynomial coefficients, highest power first.  
+
+
