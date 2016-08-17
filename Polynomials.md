@@ -21,4 +21,24 @@ Least squares polynomial fit.
 *_Returns:_*  
 **_p_** : ndarray. Polynomial coefficients, highest power first.  
 
+_Example:_  
+
+Python
+
+    >>> import numpy
+    >>> x = numpy.array([0.0, 1.0, 2.0, 3.0,  4.0,  5.0])
+    >>> y = numpy.array([0.0, 0.8, 0.9, 0.1, -0.8, -1.0])
+    >>> numpy.polyfit(x, y, 3)
+        array([ 0.08703704, -0.81349206,  1.69312169, -0.03968254])
+
+<br>
+Javascript with PyExtJS
+
+    > x = [0.0, 1.0, 2.0, 3.0,  4.0,  5.0];
+      [0.0, 1.0, 2.0, 3.0,  4.0,  5.0]
+    > y = [0.0, 0.8, 0.9, 0.1, -0.8, -1.0];
+      [0.0, 0.8, 0.9, 0.1, -0.8, -1.0]
+    > numpy.polyfit(x, y, 3);
+      [0.0870370370370341, -0.8134920634920405, 1.6931216931216477, -0.039682539682528106]
+
 
